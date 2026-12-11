@@ -32,7 +32,6 @@ from enigma import eTimer
 from Components.config import ConfigSubsection, ConfigYesNo, ConfigText, ConfigDirectory, ConfigSelection, getConfigListEntry, config
 from Components.Label import Label
 from Components.ConfigList import ConfigListScreen, ConfigList
-from six.moves import range
 from time import gmtime, strftime, localtime, time, mktime, strptime, ctime
 import calendar
 import enigma
